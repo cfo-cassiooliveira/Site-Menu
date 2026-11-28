@@ -1,6 +1,6 @@
 /*
  * Site-Menu: cartão de madeira com os contatos sobre um gradiente laranja animado.
- * Mobile-first; breakpoints por conteúdo: 36rem (576px), 48rem (768px) e 75rem (1200px).
+ * Mobile-first; breakpoints por conteúdo: 36rem (576px) e 48rem (768px). O cartão para de crescer em 75rem.
  * Custom properties não funcionam dentro de @media, por isso os breakpoints ficam documentados aqui.
  */
 
@@ -10,6 +10,10 @@
     box-sizing: border-box;
 }
 
+/*
+ * dvh acompanha a barra do navegador no celular, e min-height deixa a página rolar quando o conteúdo não cabe.
+ * O padding respeita as áreas seguras (entalhe), necessárias com viewport-fit=cover.
+ */
 body {
     margin: 0;
     min-height: 100dvh;
@@ -142,6 +146,7 @@ body {
     background: linear-gradient(90deg, transparent, var(--color-ink), transparent);
 }
 
+/* As colunas surgem conforme a largura; min(100%, ...) evita estouro em telas menores que o cartão. */
 .contacts__list {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr));
@@ -152,6 +157,7 @@ body {
     list-style: none;
 }
 
+/* Altura mínima garante área de toque confortável. */
 .contact-card {
     position: relative;
     display: flex;
@@ -180,6 +186,7 @@ body {
     transition: transform var(--duration-fast) ease;
 }
 
+/* Posicionados para ficarem acima da faixa de cor. */
 .contact-card__icon,
 .contact-card__text {
     position: relative;
@@ -204,6 +211,7 @@ body {
     transform: scaleX(1);
 }
 
+/* Cada modificador só informa a cor; o efeito fica na regra base. */
 .contact-card--portfolio { --brand: var(--brand-portfolio); }
 .contact-card--linkedin { --brand: var(--brand-linkedin); }
 .contact-card--github { --brand: var(--brand-github); }

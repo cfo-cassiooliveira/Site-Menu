@@ -6,12 +6,8 @@
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-[![SEO](https://img.shields.io/badge/SEO_Optimized-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://developers.google.com/search/docs)
 
-<img src="https://info.cassiofernandooliveira.com.br/favicons/logo.png" alt="Logo" width="120" style="border-radius: 50%"/>
-
-**Site de contato profissional com design moderno, animações fluidas e otimizado para SEO e IAs**
+**Página de contatos e redes sociais profissionais**
 
 [🌐 Ver Site](https://info.cassiofernandooliveira.com.br) • [🗂️ Portfólio](https://cassiofernandooliveira.com.br) • [💼 LinkedIn](https://www.linkedin.com/in/cassiofernandooliveira/) • [💻 GitHub](https://github.com/cfo-cassiooliveira)
 
@@ -19,96 +15,20 @@
 
 ---
 
-## ✨ Destaques do Projeto
+## Destaques técnicos
 
-Este projeto representa um **site de portfólio e contatos profissionais** de última geração, desenvolvido com foco em:
+- Só HTML e CSS: nenhum JavaScript executável nem rastreador de terceiros.
+- CSP por `meta` e Bootstrap Icons por CDN com versão fixa e SRI.
+- Texto branco com contraste AA sobre as cores das nove redes (testado), foco visível e ícones decorativos ocultos
+  de leitores de tela.
+- Mobile-first com `dvh` e áreas seguras; efeitos de hover só onde há ponteiro; animações desligadas com
+  `prefers-reduced-motion`.
+- `npm test` roda html-validate, Stylelint e Vitest, o mesmo comando do CI.
 
-🎨 **Design Moderno e Responsivo**
-- Interface elegante com gradientes animados
-- Partículas flutuantes decorativas
-- Cards interativos com efeitos hover sofisticados
-- Layout 100% responsivo para todos os dispositivos
+## Uso de IA
 
-🚀 **Performance e Experiência do Usuário**
-- Animações otimizadas com GPU acceleration
-- Carregamento rápido e eficiente
-- Compatibilidade cross-browser
-- Suporte a diferentes densidades de pixel (Retina displays)
-
-🔍 **SEO e Indexação de IA**
-- Schema.org completo (Person, WebSite, WebPage, ProfessionalService)
-- Meta tags Open Graph e Twitter Cards
-- Sitemap.xml estruturado com imagens
-- Robots.txt otimizado para bots de IA (GPTBot, Claude-Web, etc.)
-- Conteúdo semântico para melhor compreensão por IAs
-
-♿ **Acessibilidade**
-- Tags semânticas HTML5
-- ARIA labels em todos os links
-- Suporte a `prefers-reduced-motion`
-- Alto contraste e legibilidade
-
-### 🎨 Design e Animações
-
-- **Gradiente Animado em 7 Cores**: Background que se move suavemente em 8 segundos
-- **6 Partículas Flutuantes**: Elementos decorativos com rotação 360° e movimento horizontal
-- **Brilho Pulsante**: Overlay radial com efeito de respiração
-- **Cards Interativos**: 9 cards (portfólio, redes sociais e contatos) com:
-  - Efeito hover com elevação e escala
-  - Overlay colorido específico para cada rede
-  - Transições suaves com cubic-bezier
-  - Animação de entrada escalonada
-
-### 📱 Responsividade Completa
-
-| Breakpoint | Descrição | Grid Layout |
-|------------|-----------|-------------|
-| **2560px+** | TVs e Monitores Ultrawide | 4 colunas |
-| **1920px+** | Desktop 4K | 3 colunas |
-| **1200px-1919px** | Desktop Grande | 3 colunas |
-| **992px-1199px** | Desktop Médio | 3 colunas |
-| **768px-991px** | Tablet Grande | 2 colunas |
-| **576px-767px** | Tablet / Mobile Grande | 1 coluna |
-| **480px-575px** | Mobile Médio | 1 coluna |
-| **375px-479px** | Mobile Pequeno | 1 coluna |
-| **≤374px** | Mobile Muito Pequeno | 1 coluna |
-
-### 🔄 Header Inteligente (Mobile)
-
-- **Sticky Header**: Fixo no topo ao rolar
-- **Nome Sempre Visível**: Título permanece mesmo ao rolar
-- **Subtítulo Oculto**: Desaparece automaticamente após 50px de scroll
-- **Tamanho Adaptativo**: Reduz proporcionalmente em cada breakpoint
-
-### 🔍 Otimização SEO Avançada
-
-#### Meta Tags Completas
-- ✅ Title otimizado com palavras-chave
-- ✅ Description detalhada e atrativa
-- ✅ Keywords estratégicas
-- ✅ Open Graph (Facebook, LinkedIn)
-- ✅ Twitter Cards
-- ✅ Canonical URL
-- ✅ Robots meta tags
-
-#### Structured Data (Schema.org)
-```json
-✅ Person Schema        - Informações profissionais completas
-✅ WebSite Schema       - Dados do site
-✅ WebPage Schema       - Informações da página
-✅ ProfessionalService  - Serviços oferecidos
-✅ ContactPoint         - Múltiplos pontos de contato
-✅ PostalAddress        - Localização geográfica
-```
-
-#### Bots e Crawlers
-```
-✅ Googlebot      - Otimizado com crawl-delay
-✅ Bingbot        - Configurado para indexação eficiente
-✅ GPTBot         - Permitido explicitamente
-✅ Claude-Web     - Acesso liberado
-✅ anthropic-ai   - Indexação habilitada
-```
+Este projeto foi desenvolvido com auxílio de IA (**Claude Code**), na implementação e em code review. As mudanças
+passam por testes automatizados e CI antes de entrar na `master`.
 
 ---
 
@@ -121,53 +41,13 @@ Este projeto representa um **site de portfólio e contatos profissionais** de ú
 - Sem JavaScript e sem rastreamento de terceiros: a página não grava cookies (LGPD)
 
 ### SEO
-- **Schema.org**: Dados estruturados
+- **Schema.org**: dados estruturados `Person` em JSON-LD
 - **Open Graph Protocol**: Compartilhamento em redes sociais
 - **Twitter Cards**: Preview de links no Twitter
 
-### Performance
-- **CSS Animations**: Otimizadas com GPU
-- **Lazy Loading**: Imagens sob demanda
-- **Code Splitting**: Scripts modulares
-- **Minification**: CSS e JS otimizados
-
-
-## 📊 Recursos de Acessibilidade
-
-| Recurso | Implementação |
-|---------|---------------|
-| **ARIA Labels** | ✅ Todos os links possuem descrições |
-| **Semantic HTML** | ✅ Tags `<main>`, `<header>`, `<section>`, `<nav>` |
-| **Keyboard Navigation** | ✅ Totalmente navegável por teclado |
-| **Screen Readers** | ✅ Compatível com leitores de tela |
-| **Color Contrast** | ✅ WCAG AA compliant |
-| **Reduced Motion** | ✅ Respeita preferências do usuário |
-| **Focus Indicators** | ✅ Indicadores visuais claros |
-
----
-
 ## 🎨 Paleta de Cores
 
-### Gradiente Principal
-```css
-rgb(230, 106, 24)  /* Laranja vibrante */
-rgb(255, 140, 60)  /* Laranja claro */
-rgb(82, 50, 19)    /* Marrom escuro */
-rgb(120, 80, 40)   /* Marrom médio */
-rgba(0,2,6,1)      /* Quase preto */
-rgb(40, 20, 60)    /* Roxo escuro */
-```
-
-### Cores das Redes Sociais
-- 🟣 **Portfólio** (Site-Principal): `#4652c8 → #2e378f`
-- 🔵 **LinkedIn**: `#0077b5 → #005885`
-- ⚫ **GitHub**: `#333 → #24292e`
-- 🌈 **Instagram**: `#e4405f → #fd1d1d → #fcb045`
-- ⚪ **TikTok**: `#ff0050 → #000`
-- 🔴 **YouTube**: `#ff0000 → #cc0000`
-- 🟢 **Suno**: `#1db954 → #191414`
-- 🟢 **WhatsApp**: `#25d366 → #128c7e`
-- 🔴 **Email**: `#ea4335 → #34a853`
+As cores do gradiente de fundo e de cada rede estão em `css/tokens.css`.
 
 ---
 
@@ -210,7 +90,7 @@ O site é só HTML e CSS. Se ganhar JavaScript, ele precisa vir com testes e cob
 
 ## 📄 Licença
 
-Este projeto é de código aberto e está disponível para estudo e referência.
+O repositório é público para consulta, mas não tem arquivo de licença.
 
 ---
 

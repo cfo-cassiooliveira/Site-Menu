@@ -4,7 +4,7 @@ Herda a Constituição (`C:\Workspace\CLAUDE.md`) e o steering (`frontend.md`).
 
 - **Produto**: página de links das redes sociais, publicada no GitHub Pages (repositório público).
 - **Stack**: só HTML e CSS, **sem JavaScript** executável nem rastreadores (LGPD). Se ganhar JS, vem com testes e cobertura.
-- **Estrutura**: `index.html` · `css/` (tokens em `css/tokens.css`) · `tests/` · `structured-data.json`, `sitemap.xml`, `robots.txt`.
+- **Estrutura**: `index.html` · `css/` (tokens em `css/tokens.css`) · `tests/` · `sitemap.xml`, `robots.txt`.
 - **Não pode regredir**: CSP por `meta`, CDN com versão fixa e SRI, contraste AA, responsividade e SEO.
 
 ## Comandos

@@ -147,6 +147,13 @@ describe('seo', () => {
     expect(description.length).toBeLessThanOrEqual(160);
   });
 
+  it('openGraphAndTwitterTexts_MatchTitleAndDescription', () => {
+    expect(meta('meta[property="og:title"]')).toBe(page.title);
+    expect(meta('meta[name="twitter:title"]')).toBe(page.title);
+    expect(meta('meta[property="og:description"]')).toBe(meta('meta[name="description"]'));
+    expect(meta('meta[name="twitter:description"]')).toBe(meta('meta[name="description"]'));
+  });
+
   it('canonical_PointsToProductionDomain', () => {
     expect(page.querySelector('link[rel="canonical"]').getAttribute('href')).toBe('https://info.cassiofernandooliveira.com.br/');
   });
